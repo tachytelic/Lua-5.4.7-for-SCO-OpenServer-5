@@ -33,8 +33,8 @@ the works.
 Fetch the binary directly on the SCO box:
 
 ```sh
-# On the SCO box (assumes curl-with-TLS is installed — see curl-sco):
-curl -LO https://github.com/tachytelic/Lua-5.4.7-for-SCO-OpenServer-5/releases/download/v1.0.0/lua
+# On the SCO box (needs curl 7.88.1 installed — see curl-sco):
+/usr/local/bin/curl -LO https://github.com/tachytelic/Lua-5.4.7-for-SCO-OpenServer-5/releases/download/v1.0.0/lua
 chmod +x lua
 mv lua /usr/local/bin/lua
 lua -v
